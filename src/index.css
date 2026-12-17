@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+    --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+    --font-jp-serif: 'Noto Serif JP', 'Yu Mincho', serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+.font-jp {
+  font-family: var(--font-jp);
+}
+
+.font-jp-serif {
+  font-family: var(--font-jp-serif);
+}
+
+/* Crisp, readable Japanese ruby / furigana styling */
+ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+
+ruby rt {
+  font-family: var(--font-jp);
+  font-size: 0.56em;
+  font-weight: 500;
+  color: #4f46e5;
+  line-height: 1.1;
+  user-select: none;
+}
+
+/* Give paragraphs containing furigana comfortable line-height */
+.jp-reading-line {
+  line-height: 2.35;
+}
+
+.jp-question-line {
+  line-height: 2.15;
+}

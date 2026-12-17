@@ -1,0 +1,985 @@
+import type { QuizUnit } from '../../types/content';
+import { mimiVocabU06 } from './vocab/vocab-u06';
+
+export const mimiGoiUnit06: QuizUnit = {
+  id: 'mimi-goi-unit-06',
+  bookId: 'mimi-goi',
+  kind: 'quiz',
+  titleJp: 'Unit 06 {副詞|ふくし} A + {接続詞|せつぞくし} — {練習問題|れんしゅうもんだい} I',
+  titleVi: 'Unit 06: Phó từ A + Liên từ (Từ 511 ~ 580) — Bài tập luyện tập I',
+  subtitle: '46 câu luyện tập Phó từ & Liên từ N2 (Văn nói ⇔ Văn viết trang trọng, Từ tượng thanh/tượng hình, Chọn phó từ & liên từ theo ngữ cảnh)',
+  sourcePages: 'Sách tr. 118–119 (PDF tr. 119–120) · Đáp án tr. 279 (解答 7)',
+  vocabEntries: mimiVocabU06,
+  sections: [
+    {
+      id: 'mimi-u06-s1',
+      code: 'I',
+      instructionJp: '{同|おな}じ{意味|いみ}の「かたい{言葉|ことば}」を{一|ひと}つ{選|えら}びなさい。',
+      instructionVi: 'Chọn từ mang văn phong trang trọng / văn viết (かたい言葉) có cùng nghĩa với từ thông dụng đã cho.',
+      focusTag: 'Văn nói ⇔ Văn viết trang trọng (話し言葉・書き言葉)',
+      questions: [
+        {
+          id: 'mimi-u06-1-1',
+          number: 1,
+          prompt: '〈A〉こんど — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Lần này (văn nói: こんど) ⇔ dịp này / đợt này (văn trang trọng).',
+          correctKey: 'a',
+          grammarPoint: 'こんど ⇔ このたび（この度）',
+          explanationVi:
+            '「このたび（この度）」 là cách nói trang trọng của 「こんど」 (lần này, dịp này), rất hay dùng trong thư từ, lời chào mở đầu công việc (このたびはお世話になりました).',
+          options: [
+            {
+              key: 'a',
+              text: 'このたび',
+              meaningVi: 'lần này, dịp này (trang trọng)',
+              noteVi: 'Đúng: こんど ⇔ このたび.',
+            },
+            { key: 'b', text: 'ただちに', meaningVi: 'ngay lập tức', noteVi: 'Là dạng trang trọng của すぐに.' },
+            { key: 'c', text: 'つねに', meaningVi: 'luôn luôn', noteVi: 'Là dạng trang trọng của いつも.' },
+            { key: 'd', text: 'しばしば', meaningVi: 'thường xuyên', noteVi: 'Là dạng trang trọng của しょっちゅう.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-2',
+          number: 2,
+          prompt: '〈A〉だんだん — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Dần dần (văn nói: だんだん) ⇔ dần dần (văn viết).',
+          correctKey: 'b',
+          grammarPoint: 'だんだん ⇔ しだいに（次第に）',
+          explanationVi:
+            '「しだいに（次第に）」 là dạng văn viết trang trọng của 「だんだん」 (dần dần, từng bước chuyển biến).',
+          options: [
+            { key: 'a', text: 'いっそう', meaningVi: 'càng thêm', noteVi: 'Là dạng trang trọng của もっと.' },
+            {
+              key: 'b',
+              text: 'しだいに',
+              meaningVi: 'dần dần (次第に)',
+              noteVi: 'Đúng: だんだん ⇔ しだいに.',
+            },
+            { key: 'c', text: 'ただちに', meaningVi: 'lập tức', noteVi: 'Là dạng trang trọng của すぐに.' },
+            { key: 'd', text: 'このたび', meaningVi: 'dịp này', noteVi: 'Là dạng trang trọng của こんど.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-3',
+          number: 3,
+          prompt: '〈A〉すぐに — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Ngay lập tức (văn nói: すぐに) ⇔ lập tức (văn viết).',
+          correctKey: 'c',
+          grammarPoint: 'すぐに ⇔ ただちに（直ちに）',
+          explanationVi:
+            '「ただちに（直ちに）」 là dạng văn viết/trang trọng của 「すぐに」 (ngay lập tức, không chậm trễ — hay gặp trong thông báo khẩn, văn bản hành chính).',
+          options: [
+            { key: 'a', text: 'しだいに', meaningVi: 'dần dần', noteVi: 'Là dạng trang trọng của だんだん.' },
+            { key: 'b', text: 'つねに', meaningVi: 'luôn luôn', noteVi: 'Là dạng trang trọng của いつも.' },
+            {
+              key: 'c',
+              text: 'ただちに',
+              meaningVi: 'ngay lập tức (直ちに)',
+              noteVi: 'Đúng: すぐに ⇔ ただちに.',
+            },
+            { key: 'd', text: 'いっそう', meaningVi: 'càng thêm', noteVi: 'Là dạng trang trọng của もっと.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-4',
+          number: 4,
+          prompt: '〈A〉もっと — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Hơn nữa (văn nói: もっと) ⇔ càng thêm (văn viết).',
+          correctKey: 'd',
+          grammarPoint: 'もっと ⇔ いっそう（一層）',
+          explanationVi:
+            '「いっそう（一層）」 là dạng trang trọng của 「もっと」 (càng thêm, hơn nữa).',
+          options: [
+            { key: 'a', text: 'しばしば', meaningVi: 'thường xuyên', noteVi: 'Là dạng trang trọng của しょっちゅう.' },
+            { key: 'b', text: 'このたび', meaningVi: 'lần này', noteVi: 'Là dạng trang trọng của こんど.' },
+            { key: 'c', text: 'しだいに', meaningVi: 'dần dần', noteVi: 'Là dạng trang trọng của だんだん.' },
+            {
+              key: 'd',
+              text: 'いっそう',
+              meaningVi: 'hơn nữa, càng thêm (一層)',
+              noteVi: 'Đúng: もっと ⇔ いっそう.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-5',
+          number: 5,
+          prompt: '〈A〉しょっちゅう — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Thường xuyên / luôn miệng (văn nói: しょっちゅう) ⇔ thường xuyên (văn viết).',
+          correctKey: 'b',
+          grammarPoint: 'しょっちゅう ⇔ しばしば',
+          explanationVi:
+            '「しばしば」 là dạng văn viết trang trọng tương ứng với 「しょっちゅう」 (thường xuyên, nhiều lần).',
+          options: [
+            { key: 'a', text: 'つねに', meaningVi: 'luôn luôn', noteVi: 'Là dạng trang trọng của いつも.' },
+            {
+              key: 'b',
+              text: 'しばしば',
+              meaningVi: 'thường xuyên, nhiều lần',
+              noteVi: 'Đúng: しょっちゅう ⇔ しばしば.',
+            },
+            { key: 'c', text: 'ただちに', meaningVi: 'ngay lập tức', noteVi: 'Là dạng trang trọng của すぐに.' },
+            { key: 'd', text: 'いっそう', meaningVi: 'càng thêm', noteVi: 'Là dạng trang trọng của もっと.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-6',
+          number: 6,
+          prompt: '〈A〉いつも — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Luôn luôn (văn nói: いつも) ⇔ luôn luôn (văn viết).',
+          correctKey: 'a',
+          grammarPoint: 'いつも ⇔ つねに（常に）',
+          explanationVi:
+            '「つねに（常に）」 là dạng văn viết trang trọng của 「いつも」 (lúc nào cũng, luôn luôn).',
+          options: [
+            {
+              key: 'a',
+              text: 'つねに',
+              meaningVi: 'luôn luôn (常に)',
+              noteVi: 'Đúng: いつも ⇔ つねに.',
+            },
+            { key: 'b', text: 'しばしば', meaningVi: 'thường xuyên', noteVi: 'Là dạng trang trọng của しょっちゅう.' },
+            { key: 'c', text: 'しだいに', meaningVi: 'dần dần', noteVi: 'Là dạng trang trọng của だんだん.' },
+            { key: 'd', text: 'このたび', meaningVi: 'lần này', noteVi: 'Là dạng trang trọng của こんど.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-7',
+          number: 7,
+          prompt: '〈B〉ぜんぶ — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Toàn bộ / tất cả (văn nói: ぜんぶ) ⇔ tất thảy (văn viết).',
+          correctKey: 'c',
+          grammarPoint: 'ぜんぶ ⇔ すべて（全て）',
+          explanationVi:
+            '「すべて（全て）」 là dạng trang trọng hơn của 「ぜんぶ」 (toàn bộ, tất cả).',
+          options: [
+            { key: 'a', text: 'ほぼ', meaningVi: 'hầu như, đại khái', noteVi: 'Là dạng trang trọng của だいたい.' },
+            { key: 'b', text: 'たしょう', meaningVi: 'ít nhiều, một chút', noteVi: 'Là dạng trang trọng của ちょっと.' },
+            {
+              key: 'c',
+              text: 'すべて',
+              meaningVi: 'tất cả, toàn bộ (全て)',
+              noteVi: 'Đúng: ぜんぶ ⇔ すべて.',
+            },
+            { key: 'd', text: 'ふたたび', meaningVi: 'một lần nữa', noteVi: 'Là dạng trang trọng của もう一度.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-8',
+          number: 8,
+          prompt: '〈B〉もう{一度|いちど} — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Một lần nữa (もう{一度|いちど}) ⇔ lại một lần nữa (văn viết).',
+          correctKey: 'b',
+          grammarPoint: 'もう一度 ⇔ ふたたび（再び）',
+          explanationVi:
+            '「ふたたび（再び）」 là dạng văn viết trang trọng của 「もう一度」 (lại một lần nữa, tái diễn).',
+          options: [
+            { key: 'a', text: 'まもなく', meaningVi: 'chẳng bao lâu nữa', noteVi: 'Là dạng trang trọng của もうすぐ.' },
+            {
+              key: 'b',
+              text: 'ふたたび',
+              meaningVi: 'một lần nữa (再び)',
+              noteVi: 'Đúng: もう一度 ⇔ ふたたび.',
+            },
+            { key: 'c', text: 'さきほど', meaningVi: 'vừa nãy', noteVi: 'Là dạng trang trọng của さっき.' },
+            { key: 'd', text: 'すべて', meaningVi: 'toàn bộ', noteVi: 'Là dạng trang trọng của ぜんぶ.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-9',
+          number: 9,
+          prompt: '〈B〉もうすぐ — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Sắp sửa (văn nói: もうすぐ) ⇔ chẳng bao lâu nữa (văn trang trọng).',
+          correctKey: 'a',
+          grammarPoint: 'もうすぐ ⇔ まもなく（間もなく）',
+          explanationVi:
+            '「まもなく（間もなく）」 là dạng lịch sự/trang trọng của 「もうすぐ」 (sắp tới nơi, chẳng bao lâu nữa — rất quen thuộc trong thông báo trên tàu điện).',
+          options: [
+            {
+              key: 'a',
+              text: 'まもなく',
+              meaningVi: 'sắp sửa, chẳng bao lâu nữa (間もなく)',
+              noteVi: 'Đúng: もうすぐ ⇔ まもなく.',
+            },
+            { key: 'b', text: 'さきほど', meaningVi: 'vừa nãy', noteVi: 'Là dạng trang trọng của さっき.' },
+            { key: 'c', text: 'ほぼ', meaningVi: 'hầu như', noteVi: 'Là dạng trang trọng của だいたい.' },
+            { key: 'd', text: 'ふたたび', meaningVi: 'một lần nữa', noteVi: 'Là dạng trang trọng của もう一度.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-10',
+          number: 10,
+          prompt: '〈B〉だいたい — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Đại khái / khoảng chừng (văn nói: だいたい) ⇔ hầu như / xấp xỉ (văn viết).',
+          correctKey: 'd',
+          grammarPoint: 'だいたい ⇔ ほぼ',
+          explanationVi:
+            '「ほぼ」 là dạng văn viết gọn và trang trọng của 「だいたい」 (hầu như, xấp xỉ, gần như toàn bộ).',
+          options: [
+            { key: 'a', text: 'たしょう', meaningVi: 'ít nhiều, một chút', noteVi: 'Là dạng trang trọng của ちょっと.' },
+            { key: 'b', text: 'すべて', meaningVi: 'toàn bộ', noteVi: 'Là dạng trang trọng của ぜんぶ.' },
+            { key: 'c', text: 'まもなく', meaningVi: 'sắp sửa', noteVi: 'Là dạng trang trọng của もうすぐ.' },
+            {
+              key: 'd',
+              text: 'ほぼ',
+              meaningVi: 'hầu như, xấp xỉ',
+              noteVi: 'Đúng: だいたい ⇔ ほぼ.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-11',
+          number: 11,
+          prompt: '〈B〉さっき — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Vừa nãy (văn nói: さっき) ⇔ lúc nãy (lịch sự/trang trọng).',
+          correctKey: 'c',
+          grammarPoint: 'さっき ⇔ さきほど（先ほど）',
+          explanationVi:
+            '「さきほど（先ほど）」 là cách nói lịch sự, trang trọng của 「さっき」 (vừa nãy, lúc nãy).',
+          options: [
+            { key: 'a', text: 'まもなく', meaningVi: 'sắp sửa', noteVi: 'Chỉ tương lai gần (= もうすぐ), không phải quá khứ gần.' },
+            { key: 'b', text: 'ふたたび', meaningVi: 'lại lần nữa', noteVi: 'Là dạng trang trọng của もう一度.' },
+            {
+              key: 'c',
+              text: 'さきほど',
+              meaningVi: 'vừa nãy, lúc nãy (先ほど)',
+              noteVi: 'Đúng: さっき ⇔ さきほど.',
+            },
+            { key: 'd', text: 'たしょう', meaningVi: 'ít nhiều', noteVi: 'Là dạng trang trọng của ちょっと.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-12',
+          number: 12,
+          prompt: '〈B〉ちょっと — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Một chút (văn nói: ちょっと) ⇔ ít nhiều / đôi chút (văn viết).',
+          correctKey: 'b',
+          grammarPoint: 'ちょっと ⇔ たしょう（多少）',
+          explanationVi:
+            '「たしょう（多少）」 là dạng trang trọng của 「ちょっと」 (đôi chút, ít nhiều).',
+          options: [
+            { key: 'a', text: 'ほぼ', meaningVi: 'hầu như', noteVi: 'Là dạng trang trọng của だいたい.' },
+            {
+              key: 'b',
+              text: 'たしょう',
+              meaningVi: 'ít nhiều, đôi chút (多少)',
+              noteVi: 'Đúng: ちょっと ⇔ たしょう.',
+            },
+            { key: 'c', text: 'すべて', meaningVi: 'tất cả', noteVi: 'Là dạng trang trọng của ぜんぶ.' },
+            { key: 'd', text: 'さきほど', meaningVi: 'lúc nãy', noteVi: 'Là dạng trang trọng của さっき.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-13',
+          number: 13,
+          prompt: '〈C〉でも — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Nhưng mà (văn nói: でも) ⇔ tuy nhiên (văn viết).',
+          correctKey: 'a',
+          grammarPoint: 'でも ⇔ だが',
+          explanationVi:
+            'Liên từ đối lập 「だが」 là dạng văn viết cứng/trang trọng tương ứng với 「でも」 (nhưng mà).',
+          options: [
+            {
+              key: 'a',
+              text: 'だが',
+              meaningVi: 'nhưng, tuy nhiên',
+              noteVi: 'Đúng: でも ⇔ だが.',
+            },
+            { key: 'b', text: 'あるいは', meaningVi: 'hoặc là', noteVi: 'Là dạng trang trọng của または.' },
+            { key: 'c', text: 'したがって', meaningVi: 'do đó, vì vậy', noteVi: 'Là dạng trang trọng của それで.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-14',
+          number: 14,
+          prompt: '〈C〉または — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Hoặc là (または) ⇔ hay là / hoặc là (văn viết).',
+          correctKey: 'b',
+          grammarPoint: 'または ⇔ あるいは',
+          explanationVi:
+            '「あるいは」 là liên từ chỉ sự lựa chọn đồng nghĩa với 「または」 (hoặc là).',
+          options: [
+            { key: 'a', text: 'だが', meaningVi: 'nhưng mà', noteVi: 'Là dạng trang trọng của でも.' },
+            {
+              key: 'b',
+              text: 'あるいは',
+              meaningVi: 'hoặc là, hay là',
+              noteVi: 'Đúng: または ⇔ あるいは.',
+            },
+            { key: 'c', text: 'したがって', meaningVi: 'do đó', noteVi: 'Là dạng trang trọng của それで.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-1-15',
+          number: 15,
+          prompt: '〈C〉それで — (___)（かたい{言葉|ことば}）',
+          translationVi: 'Vì thế / nên (văn nói: それで) ⇔ do đó / vì vậy (văn viết).',
+          correctKey: 'c',
+          grammarPoint: 'それで ⇔ したがって（従って）',
+          explanationVi:
+            '「したがって（従って）」 là liên từ chỉ kết quả/hệ quả mang văn phong trang trọng, tương ứng với 「それで」 (vì vậy, do đó).',
+          options: [
+            { key: 'a', text: 'だが', meaningVi: 'nhưng mà', noteVi: 'Là dạng trang trọng của でも.' },
+            { key: 'b', text: 'あるいは', meaningVi: 'hoặc là', noteVi: 'Là dạng trang trọng của または.' },
+            {
+              key: 'c',
+              text: 'したがって',
+              meaningVi: 'do đó, vì vậy (従って)',
+              noteVi: 'Đúng: それで ⇔ したがって.',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'mimi-u06-s2',
+      code: 'II',
+      instructionJp: '{次|つぎ}の{動詞|どうし}と{関係|かんけい}のある{擬音語|ぎおんご}・{擬態語|ぎたいご}の{組|く}み{合|あ}わせ（および「する」の{接続|せつぞく}）を{選|えら}びなさい。',
+      instructionVi: 'Chọn nhóm từ tượng thanh/tượng hình liên quan đến từng động từ (và kiểm tra khả năng kết hợp với 「する」).',
+      focusTag: 'Từ tượng thanh / tượng hình (オノマトペ)',
+      questions: [
+        {
+          id: 'mimi-u06-2-1',
+          number: 1,
+          prompt: '〈A〉「{歩|ある}く」と{関係|かんけい}のある{言葉|ことば}4つはどれですか？',
+          translationVi: '4 từ tượng hình nào sau đây liên quan đến động từ 「歩く」 (đi bộ)?',
+          correctKey: 'a',
+          grammarPoint: 'うろうろ・のろのろ・ふらふら・ぶらぶら（歩く）',
+          explanationVi:
+            'Cả 4 từ đều mô tả dáng đi: 「うろうろ」 (đi loanh quanh không mục đích/bối rối), 「のろのろ」 (đi chậm rì rì), 「ふらふら」 (đi loạng choạng vì chóng mặt/say), 「ぶらぶら」 (đi dạo thong thả, lang thang).',
+          options: [
+            {
+              key: 'a',
+              text: 'うろうろ・のろのろ・ふらふら・ぶらぶら',
+              meaningVi: 'loanh quanh / chậm rì / loạng choạng / lang thang',
+              noteVi: 'Đúng (a, f, i, j): Cả 4 từ đều đi với 歩く.',
+            },
+            { key: 'b', text: 'うろうろ・どきどき・ふらふら・ぶらぶら', meaningVi: 'có どきどき (hồi hộp)', noteVi: 'どきどき liên quan đến 緊張する, không phải 歩く.' },
+            { key: 'c', text: 'のろのろ・にっこり・ふらふら・ぶらぶら', meaningVi: 'có にっこり (cười mỉm)', noteVi: 'にっこり liên quan đến 笑う.' },
+            { key: 'd', text: 'うろうろ・のろのろ・はらはら・びしょびしょ', meaningVi: 'có はらはら / びしょびしょ', noteVi: 'はらはら (lo lắng) và びしょびしょ (ướt sũng) không đi với 歩く.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-2-2',
+          number: 2,
+          prompt: '〈A〉「{笑|わら}う」と{関係|かんけい}のある{言葉|ことば}2つはどれですか？',
+          translationVi: '2 từ tượng hình nào sau đây liên quan đến động từ 「笑う」 (cười)?',
+          correctKey: 'b',
+          grammarPoint: 'にっこり・にやにや（笑う）',
+          explanationVi:
+            '「にっこり」 là cười mỉm tươi tắn, dịu dàng; còn 「にやにや」 là cười tủm tỉm, cười gian/cười một mình có vẻ khó hiểu.',
+          options: [
+            { key: 'a', text: 'どきどき・はらはら', meaningVi: 'tim đập thình thịch / thấp thỏm', noteVi: 'Liên quan đến 緊張する.' },
+            {
+              key: 'b',
+              text: 'にっこり・にやにや',
+              meaningVi: 'cười mỉm tươi / cười tủm tỉm',
+              noteVi: 'Đúng (d, e): Cả hai đều mô tả cách cười (笑う).',
+            },
+            { key: 'c', text: 'かんかん・びしょびしょ', meaningVi: 'nổi trận lôi đình / ướt sũng', noteVi: 'Liên quan đến 怒る và ぬれる.' },
+            { key: 'd', text: 'にっこり・ふらふら', meaningVi: 'cười mỉm / loạng choạng', noteVi: 'ふらふら liên quan đến 歩く.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-2-3',
+          number: 3,
+          prompt: '〈A〉「{怒|おこ}る」と{関係|かんけい}のある{言葉|ことば}はどれですか？',
+          translationVi: 'Từ tượng hình nào sau đây liên quan đến động từ 「怒る」 (tức giận)?',
+          correctKey: 'c',
+          grammarPoint: 'かんかんに怒る: nổi trận lôi đình, giận dữ đùng đùng',
+          explanationVi:
+            '「かんかん」 (cũng viết カンカン) đi trong cụm 「かんかんに怒る」 mang nghĩa giận dữ đùng đùng, nổi trận lôi đình.',
+          options: [
+            { key: 'a', text: 'びしょびしょ', meaningVi: 'ướt sũng', noteVi: 'Đi với ぬれる.' },
+            { key: 'b', text: 'はらはら', meaningVi: 'thấp thỏm lo âu', noteVi: 'Đi với 緊張する.' },
+            {
+              key: 'c',
+              text: 'かんかん',
+              meaningVi: 'giận dữ đùng đùng (かんかんに怒る)',
+              noteVi: 'Đúng (b): かんかんに怒る = nổi trận lôi đình.',
+            },
+            { key: 'd', text: 'にやにや', meaningVi: 'cười tủm tỉm', noteVi: 'Đi với 笑う.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-2-4',
+          number: 4,
+          prompt: '〈A〉「{緊張|きんちょう}する」と{関係|かんけい}のある{言葉|ことば}2つはどれですか？',
+          translationVi: '2 từ tượng hình nào sau đây liên quan đến 「緊張する」 (căng thẳng, hồi hộp)?',
+          correctKey: 'd',
+          grammarPoint: 'どきどき・はらはら（緊張する）',
+          explanationVi:
+            '「どきどき」 mô tả tim đập thình thịch vì hồi hộp/lo lắng; 「はらはら」 mô tả cảm giác thấp thỏm đứng ngồi không yên khi theo dõi tình huống nguy hiểm/căng thẳng.',
+          options: [
+            { key: 'a', text: 'にっこり・にやにや', meaningVi: 'cười mỉm / cười tủm tỉm', noteVi: 'Liên quan đến 笑う.' },
+            { key: 'b', text: 'うろうろ・ふらふら', meaningVi: 'loanh quanh / loạng choạng', noteVi: 'Liên quan đến 歩く.' },
+            { key: 'c', text: 'かんかん・どきどき', meaningVi: 'giận dữ / hồi hộp', noteVi: 'かんかん liên quan đến 怒る.' },
+            {
+              key: 'd',
+              text: 'どきどき・はらはら',
+              meaningVi: 'tim đập thình thịch / thấp thỏm lo âu',
+              noteVi: 'Đúng (c, g): Cả hai đều liên quan đến cảm giác hồi hộp, căng thẳng (緊張する).',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-2-5',
+          number: 5,
+          prompt: '〈A〉「{揺|ゆ}れる」と{関係|かんけい}のある{言葉|ことば}はどれですか？',
+          translationVi: 'Từ tượng hình nào sau đây liên quan đến động từ 「揺れる」 (đung đưa, lắc lư)?',
+          correctKey: 'b',
+          grammarPoint: 'ぶらぶら（揺れる）: đung đưa, lủng lẳng',
+          explanationVi:
+            '「ぶらぶら」 được dùng hai lần trong bài này: vừa có nghĩa "đi dạo lang thang" (歩く), vừa có nghĩa "treo lủng lẳng đung đưa qua lại" (揺れる — ví dụ: 足をぶらぶらさせる).',
+          options: [
+            { key: 'a', text: 'のろのろ', meaningVi: 'chậm chạp', noteVi: 'Không chỉ sự đung đưa lủng lẳng.' },
+            {
+              key: 'b',
+              text: 'ぶらぶら',
+              meaningVi: 'đung đưa, lủng lẳng',
+              noteVi: 'Đúng (j): ぶらぶら vừa đi với 歩く vừa đi với 揺れる.',
+            },
+            { key: 'c', text: 'びしょびしょ', meaningVi: 'ướt sũng', noteVi: 'Đi với ぬれる.' },
+            { key: 'd', text: 'かんかん', meaningVi: 'giận dữ', noteVi: 'Đi với 怒る.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-2-6',
+          number: 6,
+          prompt: '〈A〉「ぬれる」と{関係|かんけい}のある{言葉|ことば}はどれですか？',
+          translationVi: 'Từ tượng hình nào sau đây liên quan đến động từ 「ぬれる」 (bị ướt)?',
+          correctKey: 'a',
+          grammarPoint: 'びしょびしょにぬれる: ướt sũng, ướt như chuột lột',
+          explanationVi:
+            '「びしょびしょ」 mô tả trạng thái ướt sũng nước (雨でびしょびしょにぬれる).',
+          options: [
+            {
+              key: 'a',
+              text: 'びしょびしょ',
+              meaningVi: 'ướt sũng',
+              noteVi: 'Đúng (h): びしょびしょにぬれる = ướt sũng.',
+            },
+            { key: 'b', text: 'ふらふら', meaningVi: 'loạng choạng', noteVi: 'Đi với 歩く.' },
+            { key: 'c', text: 'はらはら', meaningVi: 'thấp thỏm', noteVi: 'Đi với 緊張する.' },
+            { key: 'd', text: 'かんかん', meaningVi: 'giận đùng đùng', noteVi: 'Đi với 怒る.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-2-7',
+          number: 7,
+          prompt: '〈B〉a〜j（うろうろ・かんかん・どきどき・にっこり・にやにや・のろのろ・はらはら・びしょびしょ・ふらふら・ぶらぶら）の{中|なか}で、「する」が{付|つ}かない{言葉|ことば}（{残|のこ}りの8つはすべて「〜する」が{可|か}）はどれですか？',
+          translationVi: 'Trong 10 từ a~j trên, 2 từ nào KHÔNG thể gắn trực tiếp 「する」 (8 từ còn lại đều dùng được ở dạng 「〜する」)?',
+          correctKey: 'c',
+          grammarPoint: '「〜する」が付くオノマトペ（a, c, d, e, f, g, i, j）⇔ 付かない（b かんかん, h びしょびしょ）',
+          explanationVi:
+            'Theo đáp án sách, 8 từ có thể gắn 「する」 là: a うろうろする, c どきどきする, d にっこりする, e にやにやする, f のろのろする, g はらはらする, i ふらふらする, j ぶらぶらする. Riêng 「b かんかん」 (dùng かんかんに怒る／かんかんだ) và 「h びしょびしょ」 (dùng びしょびしょにぬれる／びしょびしょだ) KHÔNG dùng ở dạng 「〜する」.',
+          options: [
+            { key: 'a', text: 'にっこり・にやにや', meaningVi: 'd, e', noteVi: 'Cả にっこりする và にやにやする đều dùng được.' },
+            { key: 'b', text: 'どきどき・はらはら', meaningVi: 'c, g', noteVi: 'Cả どきどきする và はらはらする đều dùng được.' },
+            {
+              key: 'c',
+              text: 'かんかん・びしょびしょ',
+              meaningVi: 'b, h (không gắn する)',
+              noteVi: 'Đúng: Chỉ b かんかん và h びしょびしょ không gắn する; 8 từ còn lại (a, c, d, e, f, g, i, j) đều đi với する.',
+            },
+            { key: 'd', text: 'うろうろ・ぶらぶら', meaningVi: 'a, j', noteVi: 'Cả うろうろする và ぶらぶらする đều rất thông dụng.' },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'mimi-u06-s3',
+      code: 'III',
+      instructionJp: '{正|ただ}しい{言葉|ことば}を{選|えら}びなさい。{答|こた}えは{一|ひと}つとは{限|かぎ}りません。',
+      instructionVi: 'Chọn phó từ hoặc liên từ phù hợp nhất với ngữ cảnh (lưu ý: một số câu chấp nhận nhiều hơn một đáp án đúng).',
+      focusTag: 'Phó từ & Liên từ trong ngữ cảnh (文脈規定)',
+      questions: [
+        {
+          id: 'mimi-u06-3-1',
+          number: 1,
+          prompt: '{台風|たいふう}の{被害|ひがい}はこのあたりが(___){大|おお}きかった。',
+          translationVi: 'Thiệt hại do bão thì khu vực quanh đây là lớn nhất.',
+          correctKey: 'c',
+          grammarPoint: 'もっとも（最も）: nhất (= いちばん)',
+          explanationVi:
+            'Cấu trúc 「このあたりが〜大きかった」 so sánh các khu vực với nhau, nên cần phó từ so sánh bậc nhất 「もっとも」 (= いちばん).',
+          options: [
+            { key: 'a', text: '{少々|しょうしょう}', meaningVi: 'một chút', noteVi: '少々 không dùng để nhấn mạnh mức độ thiệt hại lớn nhất.' },
+            { key: 'b', text: '{相当|そうとう}', meaningVi: 'khá, đáng kể', noteVi: 'Khi đã có 「このあたりが」 (khu này là...) trong mạch so sánh, sách chọn もっとも.' },
+            {
+              key: 'c',
+              text: 'もっとも',
+              meaningVi: 'nhất (最も)',
+              noteVi: 'Đúng: このあたりがもっとも大きかった = khu vực quanh đây bị thiệt hại lớn nhất.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-2',
+          number: 2,
+          prompt: 'レポートは(___){完成|かんせい}している。',
+          translationVi: 'Bản báo cáo đã hoàn thành gần như xong hết (hầu như hoàn thiện).',
+          correctKey: 'b',
+          grammarPoint: 'ほぼ完成している: gần như đã hoàn thành',
+          explanationVi:
+            '「ほぼ」 (= だいたい) mang nghĩa "hầu như, gần như toàn bộ", kết hợp rất tự nhiên với 「完成している」 (đã hoàn thành).',
+          options: [
+            { key: 'a', text: 'できるだけ', meaningVi: 'cố gắng hết mức có thể', noteVi: 'Dùng với hành động có ý chí (できるだけ早く書く), không dùng với trạng thái 完成している.' },
+            {
+              key: 'b',
+              text: 'ほぼ',
+              meaningVi: 'hầu như, gần như',
+              noteVi: 'Đúng: レポートはほぼ完成している = báo cáo đã gần như hoàn thành.',
+            },
+            { key: 'c', text: 'わりに', meaningVi: 'tương đối (so với dự kiến)', noteVi: 'わりに thường đi với tính từ đánh giá (わりに安い), không đi với 完成している.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-3',
+          number: 3,
+          prompt: '{彼|かれ}は「だいじょうぶです」と{自信|じしん}(___)に{答|こた}えた。',
+          translationVi: 'Anh ấy trả lời đầy tự tin rằng "Không sao đâu ạ".',
+          correctKey: 'b',
+          grammarPoint: '自信たっぷりに: đầy tự tin',
+          explanationVi:
+            'Cụm collocation cố định ở N2: 「自信たっぷり（に）」 (tràn đầy tự tin). Không dùng 「自信いっぱいに」.',
+          options: [
+            { key: 'a', text: 'いっぱい', meaningVi: 'đầy (số lượng/không gian)', noteVi: 'Không dùng 自信いっぱいに (dùng 自信たっぷり).' },
+            {
+              key: 'b',
+              text: 'たっぷり',
+              meaningVi: 'dồi dào, tràn đầy',
+              noteVi: 'Đúng: 自信たっぷりに答えた = trả lời với vẻ tràn đầy tự tin.',
+            },
+            { key: 'c', text: 'わりあい', meaningVi: 'tương đối', noteVi: 'Sai nghĩa và sai cách kết hợp.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-4',
+          number: 4,
+          prompt: '{来日|らいにち}したばかりのころは、{見|み}るもの{聞|き}くもの(___)が{珍|めずら}しかった。',
+          translationVi: 'Hồi mới sang Nhật, mọi thứ nhìn thấy nghe thấy cái gì cũng đều lạ lẫm.',
+          correctKey: 'd',
+          grammarPoint: 'すべて／何もかも: tất cả / mọi thứ tất tần tật',
+          explanationVi:
+            'Cả 「すべて」 (tất cả) và 「何もかも」 (tất tần tật mọi thứ) đều ghép tự nhiên sau 「見るもの聞くもの」 để nhấn mạnh mọi thứ đều mới lạ. Đáp án sách chấp nhận cả hai.',
+          options: [
+            { key: 'a', text: 'すべて（のみ）', meaningVi: 'chỉ すべて', noteVi: 'Thiếu 何もかも — cả hai đều đúng.' },
+            { key: 'b', text: '{多少|たしょう}', meaningVi: 'ít nhiều, một chút', noteVi: 'Không khớp với cấu trúc 見るもの聞くもの〜が.' },
+            { key: 'c', text: '{何|なに}もかも（のみ）', meaningVi: 'chỉ 何もかも', noteVi: 'Thiếu すべて — cả hai đều đúng.' },
+            {
+              key: 'd',
+              text: 'すべて・{何|なに}もかも（{両方可|りょうほうか}）',
+              meaningVi: 'cả すべて và 何もかも đều đúng',
+              noteVi: 'Đúng: Đáp án sách là 「すべて／何もかも」.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-5',
+          number: 5,
+          prompt: '{朝|あさ}から{降|ふ}っていた{強|つよ}い{雨|あめ}は、{夜|よる}になると(___){強|つよ}くなった。',
+          translationVi: 'Cơn mưa to rơi từ sáng đến tối lại càng trở nên dữ dội hơn nữa.',
+          correctKey: 'd',
+          grammarPoint: 'いちだんと／いっそう／さらに: càng thêm, hơn nữa',
+          explanationVi:
+            'Cả 3 phó từ 「いちだんと（一段と）」, 「いっそう（一層）」 và 「さらに（更に）」 đều có nghĩa "càng thêm, tăng thêm một bậc nữa" khi mức độ vốn đã cao (強い雨が〜強くなった). Đáp án sách chấp nhận cả 3!',
+          options: [
+            { key: 'a', text: 'いちだんと（のみ）', meaningVi: 'chỉ いちだんと', noteVi: 'Đúng nhưng thiếu いっそう và さらに.' },
+            { key: 'b', text: 'いっそう（のみ）', meaningVi: 'chỉ いっそう', noteVi: 'Đúng nhưng thiếu いちだんと và さらに.' },
+            { key: 'c', text: 'さらに（のみ）', meaningVi: 'chỉ さらに', noteVi: 'Đúng nhưng thiếu いちだんと và いっそう.' },
+            {
+              key: 'd',
+              text: 'いちだんと・いっそう・さらに（すべて{可|か}）',
+              meaningVi: 'cả 3 từ đều đúng',
+              noteVi: 'Đúng: Đáp án sách là 「いちだんと／いっそう／さらに」.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-6',
+          number: 6,
+          prompt: '{痛|いた}みが(___){強|つよ}くなってきたので、{病院|びょういん}へ{行|い}くことにした。',
+          translationVi: 'Vì cơn đau dần dần trở nên dữ dội hơn nên tôi quyết định đi bệnh viện.',
+          correctKey: 'c',
+          grammarPoint: 'しだいに／じょじょに: dần dần, từ từ',
+          explanationVi:
+            'Cả 「しだいに（次第に）」 và 「じょじょに（徐々に）」 đều diễn tả sự thay đổi diễn ra từ từ, dần dần theo thời gian. Đáp án sách chấp nhận cả hai.',
+          options: [
+            { key: 'a', text: 'しだいに（のみ）', meaningVi: 'chỉ しだいに', noteVi: 'Thiếu じょじょに — cả hai đều đúng.' },
+            { key: 'b', text: 'じょじょに（のみ）', meaningVi: 'chỉ じょじょに', noteVi: 'Thiếu しだいに — cả hai đều đúng.' },
+            {
+              key: 'c',
+              text: 'しだいに・じょじょに（{両方可|りょうほうか}）',
+              meaningVi: 'cả しだいに và じょじょに đều đúng',
+              noteVi: 'Đúng: Đáp án sách là 「しだいに／じょじょに」.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-7',
+          number: 7,
+          prompt: '30{分|ぷん}も{待|ま}って、(___)バスがやってきた。',
+          translationVi: 'Đợi tận 30 phút thì cuối cùng xe buýt cũng đã tới.',
+          correctKey: 'c',
+          grammarPoint: 'ようやく: cuối cùng thì cũng (sau thời gian chờ đợi/nỗ lực) (= やっと)',
+          explanationVi:
+            '「ようやく」 (= やっと) diễn tả sự việc mà mình mong chờ cuối cùng cũng đạt được sau thời gian chờ đợi lâu (30分も待って). 「けっきょく」 nhấn vào kết cục cuối cùng, còn 「とっくに」 là "đã từ lâu rồi".',
+          options: [
+            { key: 'a', text: 'けっきょく', meaningVi: 'rốt cuộc thì', noteVi: 'Không diễn tả sắc thái "cuối cùng cũng tới sau khi chờ đợi mệt mỏi" bằng ようやく.' },
+            { key: 'b', text: 'とっくに', meaningVi: 'đã từ lâu rồi', noteVi: 'Sai nghĩa (とっくに đi với việc đã xảy ra sớm hơn dự tính).' },
+            {
+              key: 'c',
+              text: 'ようやく',
+              meaningVi: 'cuối cùng cũng (やっと)',
+              noteVi: 'Đúng: 30分も待って、ようやくバスがやってきた.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-8',
+          number: 8,
+          prompt: '{成績|せいせき}のいい{木村君|きむらくん}は、(___)のうちにその{問題|もんだい}を{解|と}いてしまった。',
+          translationVi: 'Cậu Kimura học giỏi đã giải xong bài toán đó chỉ trong chớp mắt.',
+          correctKey: 'c',
+          grammarPoint: 'たちまち（のうちに）: trong chớp mắt, thoáng chốc',
+          explanationVi:
+            'Cụm cố định 「たちまちのうちに」 (chỉ trong nháy mắt / thoáng chốc). 「しきゅう」 (khẩn cấp) và 「ただちに」 (ngay lập tức) không kết hợp với 「〜のうちに」.',
+          options: [
+            { key: 'a', text: 'しきゅう', meaningVi: 'khẩn cấp (至急)', noteVi: 'Không đi với のうちに.' },
+            { key: 'b', text: 'ただちに', meaningVi: 'ngay lập tức (直ちに)', noteVi: 'Không đi với のうちに.' },
+            {
+              key: 'c',
+              text: 'たちまち',
+              meaningVi: 'trong chớp mắt (たちまちのうちに)',
+              noteVi: 'Đúng: たちまちのうちに解いてしまった = giải xong chỉ trong nháy mắt.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-9',
+          number: 9,
+          prompt: '「この{前|まえ}は{失敗|しっぱい}したけど、(___)はだいじょうぶだと{思|おも}う」',
+          translationVi: '"Lần trước thì thất bại rồi, nhưng lần này (lần tới) tôi nghĩ sẽ ổn thôi."',
+          correctKey: 'a',
+          grammarPoint: '今度（こんど）: lần này / lần tới',
+          explanationVi:
+            '「今度（こんど）」 đối lập trực tiếp với 「この前（まえ）」 (lần trước), chỉ lần này hoặc lần kế tiếp.',
+          options: [
+            {
+              key: 'a',
+              text: '{今度|こんど}',
+              meaningVi: 'lần này / lần tới',
+              noteVi: 'Đúng: この前は失敗したけど、今度はだいじょうぶ = lần trước thất bại nhưng lần này sẽ ổn.',
+            },
+            { key: 'b', text: '{後|あと}', meaningVi: 'sau đó', noteVi: 'Không tự nhiên khi đối lập với この前.' },
+            { key: 'c', text: '{先|さき}ほど', meaningVi: 'vừa nãy', noteVi: 'Chỉ quá khứ gần, sai thì ngữ cảnh.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-10',
+          number: 10,
+          prompt: '「{先日|せんじつ}はありがとうございました。(___){改|あらた}めてご{挨拶|あいさつ}に{伺|うかが}います」',
+          translationVi: '"Cảm ơn anh/chị vì hôm trước. Một dịp nào đó gần đây tôi sẽ lại đến chào hỏi trang trọng ạ."',
+          correctKey: 'a',
+          grammarPoint: 'いずれ: một ngày nào đó / dịp nào đó trong tương lai gần',
+          explanationVi:
+            '「いずれ」 diễn tả "một dịp nào đó không xác định rõ ngày cụ thể nhưng chắc chắn sẽ làm trong tương lai gần" — rất chuẩn trong lời chào giao tiếp lịch sự (いずれ改めて伺います).',
+          options: [
+            {
+              key: 'a',
+              text: 'いずれ',
+              meaningVi: 'một dịp nào đó (sớm muộn cũng)',
+              noteVi: 'Đúng: いずれ改めてご挨拶に伺います = dịp nào đó tôi sẽ lại ghé chào hỏi.',
+            },
+            { key: 'b', text: '{今後|こんご}', meaningVi: 'từ nay về sau', noteVi: '今後 chỉ khoảng thời gian liên tục từ giờ về sau (今後ともよろしく), không hợp với hành động đơn lẻ 改めて伺う.' },
+            { key: 'c', text: 'やがて', meaningVi: 'rồi chẳng bao lâu (biến đổi tự nhiên)', noteVi: 'やがて thường dùng cho sự biến đổi tự nhiên theo thời gian, không dùng cho lời hứa chủ ý.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-11',
+          number: 11,
+          prompt: '「(___){京都駅|きょうとえき}に{到着|とうちゃく}します。お{出口|でぐち}は{右側|みぎがわ}です」',
+          translationVi: '"Sắp đến ga Kyoto rồi. Cửa ra ở phía bên phải."',
+          correctKey: 'c',
+          grammarPoint: 'まもなく（間もなく）: sắp sửa, chỉ ít phút nữa',
+          explanationVi:
+            'Câu thông báo chuẩn trên tàu điện Nhật Bản: 「まもなく〜に到着します」 (sắp đến ga ~ trong giây lát).',
+          options: [
+            { key: 'a', text: 'そのうち', meaningVi: 'rồi một lúc nào đó', noteVi: 'Quá mơ hồ về thời điểm, không dùng trong thông báo tàu sắp tới ga.' },
+            { key: 'b', text: 'たちまち', meaningVi: 'trong chớp mắt', noteVi: 'Chỉ tốc độ xảy ra nhanh chóng, không dùng với nghĩa "sắp tới".' },
+            {
+              key: 'c',
+              text: 'まもなく',
+              meaningVi: 'sắp sửa, chẳng bao lâu nữa',
+              noteVi: 'Đúng: まもなく京都駅に到着します = sắp đến ga Kyoto.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-12',
+          number: 12,
+          prompt: '{祖母|そぼ}からプレゼントが{送|おく}られてきたので、(___)お{礼|れい}の{手紙|てがみ}を{書|か}いた。',
+          translationVi: 'Vì bà gửi quà tới nên tôi lập tức (ngay hôm đó) viết thư cảm ơn.',
+          correctKey: 'b',
+          grammarPoint: 'さっそく（早速）: ngay lập tức (với thái độ vui vẻ, sẵn sàng)',
+          explanationVi:
+            '「さっそく（早速）」 dùng khi bắt tay vào làm ngay một việc gì đó ngay sau khi nhận được tin vui, quà tặng hoặc cơ hội (さっそくお礼の手紙を書いた).',
+          options: [
+            { key: 'a', text: 'いきなり', meaningVi: 'đột ngột, bất thình lình', noteVi: 'Mang sắc thái bất ngờ không báo trước, sai ngữ cảnh.' },
+            {
+              key: 'b',
+              text: 'さっそく',
+              meaningVi: 'ngay lập tức (làm ngay)',
+              noteVi: 'Đúng: さっそくお礼の手紙を書いた = tôi viết thư cảm ơn ngay.',
+            },
+            { key: 'c', text: 'たちまち', meaningVi: 'trong chớp mắt', noteVi: 'Mô tả sự thay đổi nhanh, không dùng cho hành động chủ ý viết thư ngay.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-13',
+          number: 13,
+          prompt: '{私|わたし}が{起|お}きたとき、{父|ちち}は(___){出|で}かけたあとだった。',
+          translationVi: 'Lúc tôi thức dậy thì bố đã ra ngoài từ trước rồi.',
+          correctKey: 'd',
+          grammarPoint: 'すでに／とっくに: đã ~ rồi / đã ~ từ lâu rồi',
+          explanationVi:
+            'Cả 「すでに（既に）」 (đã ~ rồi) và 「とっくに」 (đã ~ từ đời nào rồi) đều khớp hoàn hảo với 「〜たあとだった」. Đáp án sách chấp nhận cả hai.',
+          options: [
+            { key: 'a', text: 'さっき', meaningVi: 'vừa nãy', noteVi: 'Không tự nhiên bằng すでに／とっくに khi nhấn mạnh việc đã hoàn tất trước đó.' },
+            { key: 'b', text: '{事前|じぜん}に', meaningVi: 'trước (chuẩn bị trước)', noteVi: 'Chỉ sự chuẩn bị trước cho một sự kiện, sai nghĩa.' },
+            { key: 'c', text: 'すでに（のみ）', meaningVi: 'chỉ すでに', noteVi: 'Thiếu とっくに — cả hai đều đúng.' },
+            {
+              key: 'd',
+              text: 'すでに・とっくに（{両方可|りょうほうか}）',
+              meaningVi: 'cả すでに và とっくに đều đúng',
+              noteVi: 'Đúng: Đáp án sách là 「すでに／とっくに」.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-14',
+          number: 14,
+          prompt: '{前日|ぜんじつ}までの{雨|あめ}が{上|あ}がり、{開会式|かいかいしき}(___)は{快晴|かいせい}だった。',
+          translationVi: 'Cơn mưa kéo dài đến hôm trước đã tạnh, đúng ngày diễn ra lễ khai mạc trời quang đãng.',
+          correctKey: 'c',
+          grammarPoint: '当日（とうじつ）: đúng ngày diễn ra sự kiện đó',
+          explanationVi:
+            '「当日（とうじつ）」 nghĩa là đúng ngày hôm diễn ra sự kiện (開会式当日、試験当日), đối ứng với 「前日」 (ngày hôm trước). 「当時」 là "thời điểm / thời kỳ đó trong quá khứ".',
+          options: [
+            { key: 'a', text: '{一時|いちじ}', meaningVi: 'tạm thời / có lúc', noteVi: 'Sai nghĩa.' },
+            { key: 'b', text: '{当時|とうじ}', meaningVi: 'thời kỳ đó (quá khứ)', noteVi: 'Dùng cho một giai đoạn quá khứ (学生当時), không đối ứng với 前日.' },
+            {
+              key: 'c',
+              text: '{当日|とうじつ}',
+              meaningVi: 'đúng ngày hôm đó (ngày tổ chức)',
+              noteVi: 'Đúng: 開会式当日は快晴だった = đúng ngày lễ khai mạc trời nắng đẹp.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-15',
+          number: 15,
+          prompt: '{弟|おとうと}は{就職|しゅうしょく}が{決|き}まらず、{家|いえ}で(___)している。',
+          translationVi: 'Em trai tôi vẫn chưa xin được việc làm nên cứ ở nhà lêu lổng (ăn không ngồi rồi).',
+          correctKey: 'c',
+          grammarPoint: 'ぶらぶらする: ăn không ngồi rồi, lêu lổng không có việc làm',
+          explanationVi:
+            '「ぶらぶらする」 ngoài nghĩa đi dạo thong thả còn có nghĩa rất hay thi N2 là "sống nhàn rỗi, không có việc làm ổn định, ăn không ngồi rồi ở nhà".',
+          options: [
+            { key: 'a', text: 'うろうろ', meaningVi: 'đi loanh quanh bối rối', noteVi: 'Không mang nghĩa "ở nhà ăn không ngồi rồi" như ぶらぶら.' },
+            { key: 'b', text: 'はらはら', meaningVi: 'thấp thỏm lo âu', noteVi: 'Sai nghĩa.' },
+            {
+              key: 'c',
+              text: 'ぶらぶら',
+              meaningVi: 'ăn không ngồi rồi, lêu lổng',
+              noteVi: 'Đúng: 家でぶらぶらしている = ở nhà không làm gì / ăn không ngồi rồi.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-16',
+          number: 16,
+          prompt: '{私|わたし}は{体|からだ}が{丈夫|じょうぶ}で、(___)かぜもひかない。',
+          translationVi: 'Cơ thể tôi khỏe mạnh nên hiếm khi nào (hầu như chẳng bao giờ) bị cảm cúm.',
+          correctKey: 'c',
+          grammarPoint: 'めったに〜ない: hiếm khi, hầu như không ~',
+          explanationVi:
+            'Cặp hô ứng phủ định kinh điển N2: 「めったに〜ない」 (hiếm khi, hầu như không bao giờ). 「たえず」 (không ngừng) và 「たまに」 (thỉnh thoảng) không đi kèm phủ định theo cách này.',
+          options: [
+            { key: 'a', text: 'たえず', meaningVi: 'liên tục, không ngừng', noteVi: 'Không đi với thể phủ định để nói "hiếm khi".' },
+            { key: 'b', text: 'たまに', meaningVi: 'thỉnh thoảng', noteVi: 'Đi với thể khẳng định (たまにかぜをひく).' },
+            {
+              key: 'c',
+              text: 'めったに',
+              meaningVi: 'hiếm khi (đi với 〜ない)',
+              noteVi: 'Đúng: めったにかぜもひかない = hầu như chẳng mấy khi bị cảm.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-17',
+          number: 17,
+          prompt: '{彼|かれ}は(___){休|やす}むから、{上司|じょうし}に{信用|しんよう}されていない。',
+          translationVi: 'Anh ta cứ nghỉ làm suốt (hết lần này đến lần khác) nên không được cấp trên tin tưởng.',
+          correctKey: 'd',
+          grammarPoint: 'しょっちゅう／たびたび: thường xuyên, hết lần này đến lần khác',
+          explanationVi:
+            'Cả 「しょっちゅう」 (suốt ngày, liên tục) và 「たびたび」 (nhiều lần, thường xuyên) đều phù hợp với ngữ cảnh nghỉ làm nhiều lần nên mất uy tín. Đáp án sách chấp nhận cả hai.',
+          options: [
+            { key: 'a', text: 'しょっちゅう（のみ）', meaningVi: 'chỉ しょっちゅう', noteVi: 'Thiếu たびたび — cả hai đều đúng.' },
+            { key: 'b', text: 'たびたび（のみ）', meaningVi: 'chỉ たびたび', noteVi: 'Thiếu しょっちゅう — cả hai đều đúng.' },
+            { key: 'c', text: 'より', meaningVi: 'hơn nữa (so sánh)', noteVi: 'より đi với tính từ/phó từ so sánh (より良い), không đi trước động từ 休む.' },
+            {
+              key: 'd',
+              text: 'しょっちゅう・たびたび（{両方可|りょうほうか}）',
+              meaningVi: 'cả しょっちゅう và たびたび đều đúng',
+              noteVi: 'Đúng: Đáp án sách là 「しょっちゅう／たびたび」.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-18',
+          number: 18,
+          prompt: '{天気|てんき}は{良|よ}かった。(___){風|かぜ}が{強|つよ}かったので、{寒|さむ}く{感|かん}じた。',
+          translationVi: 'Thời tiết thì đẹp. Tuy nhiên (chỉ có điều) gió mạnh nên tôi cảm thấy lạnh.',
+          correctKey: 'd',
+          grammarPoint: 'だが／ただ: tuy nhiên / chỉ có điều là',
+          explanationVi:
+            'Vế sau nêu điều kiện ngoại lệ/đối lập làm giảm nhẹ vế trước: dùng được cả 「だが」 (tuy nhiên) lẫn 「ただ」 (chỉ có điều là). 「では」 dùng để chuyển bước hoặc kết luận.',
+          options: [
+            { key: 'a', text: 'だが（のみ）', meaningVi: 'chỉ だが', noteVi: 'Thiếu ただ — cả hai đều đúng.' },
+            { key: 'b', text: 'ただ（のみ）', meaningVi: 'chỉ ただ', noteVi: 'Thiếu だが — cả hai đều đúng.' },
+            { key: 'c', text: 'では', meaningVi: 'vậy thì', noteVi: 'Sai quan hệ đối lập.' },
+            {
+              key: 'd',
+              text: 'だが・ただ（{両方可|りょうほうか}）',
+              meaningVi: 'cả だが và ただ đều đúng',
+              noteVi: 'Đúng: Đáp án sách là 「だが／ただ」.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-19',
+          number: 19,
+          prompt: 'A{先生|せんせい}の{試験|しけん}は{難|むずか}しい。(___){問題数|もんだいすう}も{多|おお}い。',
+          translationVi: 'Bài thi của thầy A đã khó, hơn nữa số lượng câu hỏi lại còn nhiều.',
+          correctKey: 'b',
+          grammarPoint: 'しかも: hơn nữa, thêm vào đó (bổ sung cùng chiều)',
+          explanationVi:
+            'Vế 1: bài thi khó (tiêu cực); Vế 2: số câu hỏi cũng nhiều (bổ sung thêm yếu tố cùng chiều) → dùng liên từ bổ sung 「しかも」 (hơn nữa, đã vậy lại còn).',
+          options: [
+            { key: 'a', text: 'したがって', meaningVi: 'do đó, vì vậy', noteVi: 'Khó không phải nguyên nhân trực tiếp khiến số câu nhiều.' },
+            {
+              key: 'b',
+              text: 'しかも',
+              meaningVi: 'hơn nữa, thêm vào đó',
+              noteVi: 'Đúng: 試験は難しい。しかも問題数も多い = đã khó mà lại còn nhiều câu.',
+            },
+            { key: 'c', text: '{要|よう}するに', meaningVi: 'tóm lại là', noteVi: 'Dùng để đúc kết ý chính, không dùng để thêm thông tin mới.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-20',
+          number: 20,
+          prompt: '「ちょっと{買|か}い{物|もの}に{行|い}ってきて」「いやだよ。(___){今|いま}、テレビが{面白|おもしろ}いところなんだ」',
+          translationVi: '"Đi mua đồ giúp một chút đi." "Không chịu đâu. Tại vì bây giờ tivi đang đến đoạn hay mà!"',
+          correctKey: 'b',
+          grammarPoint: 'だって: tại vì... mà (văn nói thân mật, biện minh/phản bác)',
+          explanationVi:
+            'Trong hội thoại thân mật (いやだよ / 〜なんだ), để đưa ra lý do biện minh hoặc từ chối một cách nũng nịu/tự nhiên dùng 「だって」. 「なぜなら」 quá cứng (văn viết/thuyết trình).',
+          options: [
+            { key: 'a', text: 'そう{言|い}えば', meaningVi: 'nói mới nhớ', noteVi: 'Dùng để nhớ ra chuyện liên quan, không phải nêu lý do từ chối.' },
+            {
+              key: 'b',
+              text: 'だって',
+              meaningVi: 'tại vì... mà (văn nói)',
+              noteVi: 'Đúng: いやだよ。だって今、テレビが面白いところなんだ.',
+            },
+            { key: 'c', text: 'なぜなら', meaningVi: 'bởi vì là (văn viết)', noteVi: 'Quá trang trọng, không khớp với lời thoại suồng sã いやだよ.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-21',
+          number: 21,
+          prompt: '「お{久|ひさ}しぶりです。{今日|きょう}も{寒|さむ}いですね」「そうですね。(___)、{新|あたら}しいお{仕事|しごと}はいかがですか」',
+          translationVi: '"Lâu rồi không gặp. Hôm nay trời cũng lạnh nhỉ." "Đúng vậy nhỉ. Nhân tiện (à mà), công việc mới của anh thế nào rồi?"',
+          correctKey: 'c',
+          grammarPoint: 'ところで: nhân tiện, à mà này (chuyển sang đề tài khác)',
+          explanationVi:
+            'Chuyển hoàn toàn đề tài từ thời tiết (今日も寒いですね) sang công việc mới (新しいお仕事) → dùng liên từ chuyển chủ đề 「ところで」.',
+          options: [
+            { key: 'a', text: 'さて', meaningVi: 'nào, bây giờ thì', noteVi: 'さて dùng khi bắt đầu vào chủ đề chính hoặc chuẩn bị làm việc gì, không tự nhiên bằng ところで khi rẽ ngang sang chuyện khác.' },
+            { key: 'b', text: 'では', meaningVi: 'vậy thì', noteVi: 'Dùng để kết luận hoặc chào tạm biệt.' },
+            {
+              key: 'c',
+              text: 'ところで',
+              meaningVi: 'nhân tiện, à mà (chuyển đề tài)',
+              noteVi: 'Đúng: ところで、新しいお仕事はいかがですか = à mà công việc mới thế nào rồi ạ?',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-22',
+          number: 22,
+          prompt: '{久|ひさ}しぶりに{友人|ゆうじん}に{手紙|てがみ}を{出|だ}した。(___)その{手紙|てがみ}は{宛先不明|あてさきふめい}で{戻|もど}ってきた。',
+          translationVi: 'Lâu lắm rồi tôi mới gửi thư cho bạn. Thế nhưng bức thư đó lại bị trả về vì không rõ địa chỉ người nhận.',
+          correctKey: 'b',
+          grammarPoint: 'ところが: thế nhưng, vậy mà (kết quả trái ngược ngoài dự đoán)',
+          explanationVi:
+            '「ところが」 dùng khi kết quả xảy ra hoàn toàn trái ngược với mong đợi của người nói (gửi thư mong bạn nhận được, vậy mà lại bị trả về).',
+          options: [
+            { key: 'a', text: 'あるいは', meaningVi: 'hoặc là', noteVi: 'Chỉ sự lựa chọn, sai nghĩa.' },
+            {
+              key: 'b',
+              text: 'ところが',
+              meaningVi: 'thế nhưng, vậy mà (ngoài dự đoán)',
+              noteVi: 'Đúng: ところがその手紙は宛先不明で戻ってきた.',
+            },
+            { key: 'c', text: 'ところで', meaningVi: 'nhân tiện', noteVi: 'Chỉ sự chuyển chủ đề, không phải tương phản kết quả.' },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-23',
+          number: 23,
+          prompt: '「{今年|ことし}{高校|こうこう}3{年生|ねんせい}です」「(___){来年|らいねん}{卒業|そつぎょう}ですね」',
+          translationVi: '"Năm nay em học lớp 12 (năm 3 THPT) ạ." "Thế thì (suy ra) sang năm sẽ tốt nghiệp nhỉ."',
+          correctKey: 'b',
+          grammarPoint: 'すると: thế thì / suy ra là (suy luận logic từ lời đối phương)',
+          explanationVi:
+            '「すると」 ngoài nghĩa "vừa làm A thì B xảy ra" còn dùng trong hội thoại để suy luận tự nhiên từ thông tin đối phương vừa nói (năm nay lớp 12 → thế thì sang năm tốt nghiệp nhỉ). 「すなわち」 nghĩa là "tức là / nói cách khác" (định nghĩa lại cùng một khái niệm).',
+          options: [
+            { key: 'a', text: 'すなわち', meaningVi: 'tức là, nói cách khác', noteVi: 'Dùng để giải thích lại bằng từ đồng nghĩa, không dùng để suy luận bước kế tiếp trong hội thoại.' },
+            {
+              key: 'b',
+              text: 'すると',
+              meaningVi: 'thế thì, suy ra là',
+              noteVi: 'Đúng: 「すると来年卒業ですね」 = thế thì sang năm tốt nghiệp nhỉ.',
+            },
+          ],
+        },
+        {
+          id: 'mimi-u06-3-24',
+          number: 24,
+          prompt: '「{今日|きょう}はお{疲|つか}れ{様|さま}でした。(___)また{明日|あした}。」',
+          translationVi: '"Hôm nay anh/chị đã vất vả rồi ạ. Vậy hẹn gặp lại ngày mai nhé."',
+          correctKey: 'c',
+          grammarPoint: 'では（また明日）: vậy thì (lời chào kết thúc / tạm biệt)',
+          explanationVi:
+            '「では」 (văn nói thân mật là 「じゃ／じゃあ」) dùng rất phổ biến để khép lại câu chuyện và chào tạm biệt: 「ではまた明日」.',
+          options: [
+            { key: 'a', text: 'さて', meaningVi: 'nào (bắt đầu việc mới)', noteVi: 'Không dùng để chào tạm biệt.' },
+            { key: 'b', text: 'すると', meaningVi: 'thế thì / ngay lúc đó', noteVi: 'Sai ngữ cảnh chào tạm biệt.' },
+            {
+              key: 'c',
+              text: 'では',
+              meaningVi: 'vậy thì (chào tạm biệt)',
+              noteVi: 'Đúng: ではまた明日 = vậy hẹn ngày mai nhé.',
+            },
+          ],
+        },
+      ],
+    },
+  ],
+};
